@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef0638585e98a443bdffd1cc5611efa, type: 3}
+  m_Name: PlayerConfig
+  m_EditorClassIdentifier: 
+  moveSpeed: 5.5
+  lookSensitivity: 2
+  gravity: -22
+  cameraHeight: 1.65
+  characterHeight: 1.8
+  characterRadius: 0.35
+  interactionKey: 101
+  toolToggleMouseButton: 0

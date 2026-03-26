@@ -1,0 +1,14 @@
+{
+  "locale": "en",
+  "entries": [
+    { "key": "session.status.disconnected", "value": "Disconnected" },
+    { "key": "session.status.connecting", "value": "Connecting..." },
+    { "key": "session.status.connected", "value": "Connected" },
+    { "key": "session.status.joining_room", "value": "Joining room..." },
+    { "key": "session.status.loading_game", "value": "Loading game..." },
+    { "key": "session.status.leaving_room", "value": "Returning to menu..." },
+    { "key": "hud.collected.format", "value": "Collected: {0}/{1}" },
+    { "key": "hud.prompt.collect", "value": "Press E to collect" },
+    { "key": "match.completed.message", "value": "All artifacts collected\nReturning to menu..." }
+  ]
+}
